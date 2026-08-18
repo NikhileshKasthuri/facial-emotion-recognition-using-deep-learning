@@ -1,0 +1,13 @@
+# Ignore virtual environment
+venv/
+# Python cache
+__pycache__/
+# Model files
+best_hybridfer_model.pth
+# Archive folder
+archive (1)/
+# IDE folders
+.idea/
+*.pyc
+# OS files
+.DS_Store
